@@ -1,135 +1,135 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "top_today": [
     [
-      "bank",
-      2
-    ],
-    [
       "reuters",
+      6
+    ],
+    [
+      "iran",
       2
     ],
     [
-      "united",
+      "strong",
       1
     ],
     [
-      "fidelity",
+      "turnout",
       1
     ],
     [
-      "shut",
+      "spain",
       1
     ],
     [
-      "biggest",
+      "votes",
       1
     ],
     [
-      "failure",
+      "far",
       1
     ],
     [
-      "years",
+      "right",
       1
     ],
     [
-      "first",
+      "close",
       1
     ],
     [
-      "citizens",
+      "power",
       1
     ],
     [
-      "buys",
+      "opec",
       1
     ],
     [
-      "assets",
+      "set",
       1
     ],
     [
-      "msf",
+      "keep",
       1
     ],
     [
-      "charity",
+      "oil",
       1
     ],
     [
-      "condemns",
+      "output",
       1
     ],
     [
-      "israeli",
+      "unchanged",
       1
     ],
     [
-      "strike",
+      "war",
       1
     ],
     [
-      "that",
+      "capacity",
       1
     ],
     [
-      "killed",
+      "rifts",
       1
     ],
     [
-      "two",
+      "persist",
       1
     ]
   ],
   "rising": [
     [
-      "bank",
+      "iran",
       2,
-      2.73
+      2.31
     ],
     [
-      "fidelity",
+      "turnout",
       1,
       2.0
     ],
     [
-      "citizens",
+      "right",
       1,
       2.0
     ],
     [
-      "buys",
+      "keep",
       1,
       2.0
     ],
     [
-      "msf",
+      "unchanged",
       1,
       2.0
     ],
     [
-      "charity",
+      "rifts",
       1,
       2.0
     ],
     [
-      "condemns",
-      1,
-      2.0
-    ],
-    [
-      "shut",
+      "strong",
       1,
       1.88
     ],
     [
-      "biggest",
+      "votes",
       1,
       1.88
     ],
     [
-      "failure",
+      "far",
+      1,
+      1.88
+    ],
+    [
+      "close",
       1,
       1.88
     ]
