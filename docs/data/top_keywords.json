@@ -1,137 +1,137 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "top_today": [
     [
-      "reuters",
+      "hackers",
+      6
+    ],
+    [
+      "after",
       3
     ],
     [
-      "virtual",
+      "data",
+      3
+    ],
+    [
+      "acronis",
+      3
+    ],
+    [
+      "backup",
+      3
+    ],
+    [
+      "exploited",
+      3
+    ],
+    [
+      "reuters",
+      2
+    ],
+    [
+      "new",
+      2
+    ],
+    [
+      "ban",
+      2
+    ],
+    [
+      "critical",
+      2
+    ],
+    [
+      "ransomware",
+      2
+    ],
+    [
+      "plugin",
+      2
+    ],
+    [
+      "vulnerability",
+      2
+    ],
+    [
+      "breach",
+      2
+    ],
+    [
+      "roche",
       1
     ],
     [
-      "event",
+      "activates",
       1
     ],
     [
-      "cybersecurity",
+      "security",
       1
     ],
     [
-      "outlook",
+      "measures",
       1
     ],
     [
-      "2027",
+      "possible",
       1
     ],
     [
-      "cyberattacks",
-      1
-    ],
-    [
-      "stir",
-      1
-    ],
-    [
-      "business",
-      1
-    ],
-    [
-      "leaders",
-      1
-    ],
-    [
-      "who",
-      1
-    ],
-    [
-      "should",
-      1
-    ],
-    [
-      "shoulder",
-      1
-    ],
-    [
-      "costs",
-      1
-    ],
-    [
-      "anthropic",
-      1
-    ],
-    [
-      "others",
-      1
-    ],
-    [
-      "support",
-      1
-    ],
-    [
-      "post-quantum",
-      1
-    ],
-    [
-      "encryption",
-      1
-    ],
-    [
-      "guidance",
+      "cyber",
       1
     ]
   ],
   "rising": [
     [
-      "stir",
+      "acronis",
+      3,
+      6.0
+    ],
+    [
+      "backup",
+      3,
+      6.0
+    ],
+    [
+      "plugin",
+      2,
+      4.0
+    ],
+    [
+      "ban",
+      2,
+      3.53
+    ],
+    [
+      "roche",
       1,
       2.0
     ],
     [
-      "who",
+      "activates",
       1,
       2.0
     ],
     [
-      "shoulder",
+      "measures",
       1,
       2.0
     ],
     [
-      "others",
-      1,
-      2.0
-    ],
-    [
-      "should",
-      1,
+      "ransomware",
+      2,
       1.88
     ],
     [
-      "virtual",
-      1,
-      1.76
-    ],
-    [
-      "event",
-      1,
-      1.76
-    ],
-    [
-      "costs",
-      1,
-      1.76
-    ],
-    [
-      "outlook",
+      "possible",
       1,
       1.67
     ],
     [
-      "leaders",
-      1,
-      1.67
+      "hackers",
+      6,
+      1.65
     ]
   ]
 }
