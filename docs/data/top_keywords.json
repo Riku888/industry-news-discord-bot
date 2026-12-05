@@ -1,137 +1,137 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "top_today": [
     [
       "hackers",
-      6
-    ],
-    [
-      "after",
-      3
-    ],
-    [
-      "data",
-      3
-    ],
-    [
-      "acronis",
-      3
-    ],
-    [
-      "backup",
-      3
-    ],
-    [
-      "exploited",
-      3
+      2
     ],
     [
       "reuters",
       2
     ],
     [
-      "new",
+      "active",
       2
     ],
     [
-      "ban",
-      2
-    ],
-    [
-      "critical",
-      2
-    ],
-    [
-      "ransomware",
-      2
-    ],
-    [
-      "plugin",
-      2
-    ],
-    [
-      "vulnerability",
-      2
-    ],
-    [
-      "breach",
-      2
-    ],
-    [
-      "roche",
+      "china-linked",
       1
     ],
     [
-      "activates",
+      "behind",
       1
     ],
     [
-      "security",
+      "ai-powered",
       1
     ],
     [
-      "measures",
+      "breaches",
       1
     ],
     [
-      "possible",
+      "agencies",
       1
     ],
     [
-      "cyber",
+      "nyt",
+      1
+    ],
+    [
+      "reports",
+      1
+    ],
+    [
+      "google",
+      1
+    ],
+    [
+      "mozilla",
+      1
+    ],
+    [
+      "move",
+      1
+    ],
+    [
+      "ditch",
+      1
+    ],
+    [
+      "widely",
+      1
+    ],
+    [
+      "used",
+      1
+    ],
+    [
+      "cryptographic",
+      1
+    ],
+    [
+      "standard",
+      1
+    ],
+    [
+      "after",
+      1
+    ],
+    [
+      "nsa",
       1
     ]
   ],
   "rising": [
     [
-      "acronis",
-      3,
-      6.0
-    ],
-    [
-      "backup",
-      3,
-      6.0
-    ],
-    [
-      "plugin",
+      "active",
       2,
-      4.0
+      3.0
     ],
     [
-      "ban",
-      2,
-      3.53
-    ],
-    [
-      "roche",
+      "mozilla",
       1,
       2.0
     ],
     [
-      "activates",
+      "standard",
       1,
       2.0
     ],
     [
-      "measures",
+      "nyt",
       1,
-      2.0
-    ],
-    [
-      "ransomware",
-      2,
       1.88
     ],
     [
-      "possible",
+      "move",
       1,
-      1.67
+      1.88
     ],
     [
-      "hackers",
-      6,
-      1.65
+      "ditch",
+      1,
+      1.88
+    ],
+    [
+      "widely",
+      1,
+      1.88
+    ],
+    [
+      "cryptographic",
+      1,
+      1.88
+    ],
+    [
+      "china-linked",
+      1,
+      1.76
+    ],
+    [
+      "breaches",
+      1,
+      1.58
     ]
   ]
 }
