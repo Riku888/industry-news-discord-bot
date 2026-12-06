@@ -1,76 +1,32 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "top_today": [
-    [
-      "hackers",
-      2
-    ],
     [
       "reuters",
       2
     ],
     [
-      "active",
-      2
-    ],
-    [
-      "china-linked",
+      "south",
       1
     ],
     [
-      "behind",
+      "africa",
       1
     ],
     [
-      "ai-powered",
+      "transnet",
       1
     ],
     [
-      "breaches",
+      "declares",
       1
     ],
     [
-      "agencies",
+      "force",
       1
     ],
     [
-      "nyt",
-      1
-    ],
-    [
-      "reports",
-      1
-    ],
-    [
-      "google",
-      1
-    ],
-    [
-      "mozilla",
-      1
-    ],
-    [
-      "move",
-      1
-    ],
-    [
-      "ditch",
-      1
-    ],
-    [
-      "widely",
-      1
-    ],
-    [
-      "used",
-      1
-    ],
-    [
-      "cryptographic",
-      1
-    ],
-    [
-      "standard",
+      "majeure",
       1
     ],
     [
@@ -78,58 +34,102 @@
       1
     ],
     [
-      "nsa",
+      "cybersecurity",
+      1
+    ],
+    [
+      "incident",
+      1
+    ],
+    [
+      "meta",
+      1
+    ],
+    [
+      "says",
+      1
+    ],
+    [
+      "australia",
+      1
+    ],
+    [
+      "social",
+      1
+    ],
+    [
+      "media",
+      1
+    ],
+    [
+      "ban",
+      1
+    ],
+    [
+      "hit",
+      1
+    ],
+    [
+      "million",
+      1
+    ],
+    [
+      "teen",
+      1
+    ],
+    [
+      "accounts",
       1
     ]
   ],
   "rising": [
     [
-      "active",
-      2,
-      3.0
-    ],
-    [
-      "mozilla",
+      "transnet",
       1,
       2.0
     ],
     [
-      "standard",
+      "majeure",
       1,
       2.0
     ],
     [
-      "nyt",
+      "social",
+      1,
+      2.0
+    ],
+    [
+      "teen",
+      1,
+      2.0
+    ],
+    [
+      "declares",
       1,
       1.88
     ],
     [
-      "move",
-      1,
-      1.88
-    ],
-    [
-      "ditch",
-      1,
-      1.88
-    ],
-    [
-      "widely",
-      1,
-      1.88
-    ],
-    [
-      "cryptographic",
-      1,
-      1.88
-    ],
-    [
-      "china-linked",
+      "africa",
       1,
       1.76
     ],
     [
-      "breaches",
+      "media",
+      1,
+      1.76
+    ],
+    [
+      "meta",
+      1,
+      1.67
+    ],
+    [
+      "australia",
+      1,
+      1.58
+    ],
+    [
+      "ban",
       1,
       1.58
     ]
