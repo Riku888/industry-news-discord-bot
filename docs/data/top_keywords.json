@@ -1,137 +1,137 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "top_today": [
     [
+      "exchange",
+      5
+    ],
+    [
+      "warns",
+      5
+    ],
+    [
+      "microsoft",
+      5
+    ],
+    [
+      "exploited",
+      5
+    ],
+    [
       "reuters",
+      4
+    ],
+    [
+      "cyberattack",
+      4
+    ],
+    [
+      "attacks",
+      4
+    ],
+    [
+      "critical",
+      4
+    ],
+    [
+      "zero-day",
+      4
+    ],
+    [
+      "how",
+      3
+    ],
+    [
+      "patch",
+      3
+    ],
+    [
+      "vulnerability",
+      3
+    ],
+    [
+      "battery",
       2
     ],
     [
-      "south",
-      1
+      "some",
+      2
     ],
     [
-      "africa",
-      1
-    ],
-    [
-      "transnet",
-      1
-    ],
-    [
-      "declares",
-      1
-    ],
-    [
-      "force",
-      1
-    ],
-    [
-      "majeure",
-      1
+      "production",
+      2
     ],
     [
       "after",
-      1
+      2
     ],
     [
-      "cybersecurity",
-      1
+      "ai-powered",
+      2
     ],
     [
-      "incident",
-      1
+      "amid",
+      2
     ],
     [
-      "meta",
-      1
+      "apereo",
+      2
     ],
     [
-      "says",
-      1
-    ],
-    [
-      "australia",
-      1
-    ],
-    [
-      "social",
-      1
-    ],
-    [
-      "media",
-      1
-    ],
-    [
-      "ban",
-      1
-    ],
-    [
-      "hit",
-      1
-    ],
-    [
-      "million",
-      1
-    ],
-    [
-      "teen",
-      1
-    ],
-    [
-      "accounts",
-      1
+      "cas",
+      2
     ]
   ],
   "rising": [
     [
-      "transnet",
-      1,
-      2.0
+      "exchange",
+      5,
+      8.33
     ],
     [
-      "majeure",
-      1,
-      2.0
+      "apereo",
+      2,
+      4.0
     ],
     [
-      "social",
-      1,
-      2.0
+      "battery",
+      2,
+      3.75
     ],
     [
-      "teen",
-      1,
-      2.0
+      "production",
+      2,
+      3.75
     ],
     [
-      "declares",
-      1,
-      1.88
+      "cas",
+      2,
+      3.75
     ],
     [
-      "africa",
-      1,
-      1.76
+      "microsoft",
+      5,
+      3.12
     ],
     [
-      "media",
-      1,
-      1.76
+      "patch",
+      3,
+      3.1
     ],
     [
-      "meta",
-      1,
-      1.67
+      "zero-day",
+      4,
+      3.0
     ],
     [
-      "australia",
-      1,
-      1.58
+      "warns",
+      5,
+      2.94
     ],
     [
-      "ban",
-      1,
-      1.58
+      "how",
+      3,
+      2.73
     ]
   ]
 }
