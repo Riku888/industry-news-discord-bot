@@ -1,137 +1,137 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "top_today": [
     [
-      "cyberattack",
-      8
-    ],
-    [
-      "after",
-      5
-    ],
-    [
-      "siemens",
-      5
+      "flaw",
+      6
     ],
     [
       "reuters",
-      4
-    ],
-    [
-      "urges",
-      3
-    ],
-    [
-      "attack",
-      3
-    ],
-    [
-      "flaw",
-      3
-    ],
-    [
-      "cisa",
-      3
-    ],
-    [
-      "south",
-      3
-    ],
-    [
-      "exposes",
-      2
-    ],
-    [
-      "data",
-      2
-    ],
-    [
-      "security",
-      2
-    ],
-    [
-      "port",
-      2
-    ],
-    [
-      "google",
-      2
-    ],
-    [
-      "releases",
-      2
-    ],
-    [
-      "hashicorp",
-      2
+      6
     ],
     [
       "critical",
-      2
+      5
     ],
     [
-      "exchange",
-      2
-    ],
-    [
-      "hackers",
-      2
+      "microsoft",
+      5
     ],
     [
       "patch",
+      5
+    ],
+    [
+      "says",
+      4
+    ],
+    [
+      "hackers",
+      4
+    ],
+    [
+      "cybersecurity",
+      3
+    ],
+    [
+      "asp",
+      3
+    ],
+    [
+      "net",
+      3
+    ],
+    [
+      "nemesiis",
+      3
+    ],
+    [
+      "rce",
+      3
+    ],
+    [
+      "patches",
+      3
+    ],
+    [
+      "security",
+      3
+    ],
+    [
+      "flaws",
+      3
+    ],
+    [
+      "ivanti",
+      3
+    ],
+    [
+      "tuesday",
+      3
+    ],
+    [
+      "warns",
+      2
+    ],
+    [
+      "exploitation",
+      2
+    ],
+    [
+      "trump",
       2
     ]
   ],
   "rising": [
     [
-      "siemens",
+      "nemesiis",
+      3,
+      6.0
+    ],
+    [
+      "asp",
+      3,
+      5.62
+    ],
+    [
+      "ivanti",
+      3,
+      5.62
+    ],
+    [
+      "net",
+      3,
+      5.0
+    ],
+    [
+      "patch",
       5,
-      4.84
+      4.17
     ],
     [
-      "hashicorp",
-      2,
-      4.0
-    ],
-    [
-      "urges",
+      "tuesday",
       3,
       3.91
     ],
     [
-      "port",
-      2,
-      3.75
-    ],
-    [
-      "south",
+      "cybersecurity",
       3,
-      3.6
+      2.73
     ],
     [
-      "exposes",
+      "microsoft",
+      5,
+      2.68
+    ],
+    [
+      "exploitation",
       2,
-      3.33
+      2.4
     ],
     [
-      "cyberattack",
-      8,
-      3.24
-    ],
-    [
-      "releases",
-      2,
-      2.86
-    ],
-    [
-      "exchange",
-      2,
-      2.61
-    ],
-    [
-      "google",
-      2,
-      2.31
+      "flaw",
+      6,
+      2.17
     ]
   ]
 }
