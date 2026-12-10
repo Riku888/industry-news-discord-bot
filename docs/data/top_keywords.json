@@ -1,137 +1,137 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "top_today": [
     [
       "flaw",
+      11
+    ],
+    [
+      "exploited",
+      11
+    ],
+    [
+      "critical",
+      9
+    ],
+    [
+      "attacks",
+      7
+    ],
+    [
+      "microsoft",
+      6
+    ],
+    [
+      "data",
+      6
+    ],
+    [
+      "after",
+      6
+    ],
+    [
+      "warns",
       6
     ],
     [
       "reuters",
-      6
-    ],
-    [
-      "critical",
       5
     ],
     [
-      "microsoft",
+      "that",
       5
-    ],
-    [
-      "patch",
-      5
-    ],
-    [
-      "says",
-      4
-    ],
-    [
-      "hackers",
-      4
-    ],
-    [
-      "cybersecurity",
-      3
-    ],
-    [
-      "asp",
-      3
     ],
     [
       "net",
-      3
+      5
     ],
     [
-      "nemesiis",
-      3
+      "vulnerability",
+      5
+    ],
+    [
+      "attack",
+      4
     ],
     [
       "rce",
+      4
+    ],
+    [
+      "new",
+      4
+    ],
+    [
+      "nemesiis",
+      4
+    ],
+    [
+      "confirms",
+      4
+    ],
+    [
+      "under",
       3
     ],
     [
-      "patches",
+      "million",
       3
     ],
     [
-      "security",
+      "unemployment",
       3
-    ],
-    [
-      "flaws",
-      3
-    ],
-    [
-      "ivanti",
-      3
-    ],
-    [
-      "tuesday",
-      3
-    ],
-    [
-      "warns",
-      2
-    ],
-    [
-      "exploitation",
-      2
-    ],
-    [
-      "trump",
-      2
     ]
   ],
   "rising": [
     [
+      "net",
+      5,
+      7.14
+    ],
+    [
       "nemesiis",
+      4,
+      6.0
+    ],
+    [
+      "unemployment",
       3,
       6.0
     ],
     [
-      "asp",
-      3,
-      5.62
-    ],
-    [
-      "ivanti",
-      3,
-      5.62
-    ],
-    [
-      "net",
-      3,
-      5.0
-    ],
-    [
-      "patch",
-      5,
-      4.17
-    ],
-    [
-      "tuesday",
-      3,
-      3.91
-    ],
-    [
-      "cybersecurity",
-      3,
-      2.73
-    ],
-    [
-      "microsoft",
-      5,
-      2.68
-    ],
-    [
-      "exploitation",
-      2,
-      2.4
+      "exploited",
+      11,
+      4.07
     ],
     [
       "flaw",
+      11,
+      3.84
+    ],
+    [
+      "that",
+      5,
+      3.66
+    ],
+    [
+      "under",
+      3,
+      3.46
+    ],
+    [
+      "vulnerability",
+      5,
+      3.33
+    ],
+    [
+      "warns",
       6,
-      2.17
+      3.1
+    ],
+    [
+      "microsoft",
+      6,
+      2.95
     ]
   ]
 }
