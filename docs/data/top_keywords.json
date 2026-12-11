@@ -1,137 +1,137 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "top_today": [
     [
-      "flaw",
-      11
-    ],
-    [
-      "exploited",
-      11
-    ],
-    [
-      "critical",
-      9
-    ],
-    [
-      "attacks",
+      "news",
       7
     ],
     [
-      "microsoft",
-      6
-    ],
-    [
       "data",
-      6
-    ],
-    [
-      "after",
-      6
-    ],
-    [
-      "warns",
-      6
-    ],
-    [
-      "reuters",
       5
     ],
     [
-      "that",
+      "exploited",
       5
     ],
     [
-      "net",
-      5
-    ],
-    [
-      "vulnerability",
-      5
-    ],
-    [
-      "attack",
+      "cyberattacks",
       4
     ],
     [
-      "rce",
-      4
+      "payment",
+      3
     ],
     [
-      "new",
-      4
+      "breach",
+      3
     ],
     [
-      "nemesiis",
-      4
+      "states",
+      3
+    ],
+    [
+      "agencies",
+      3
+    ],
+    [
+      "government",
+      3
+    ],
+    [
+      "down",
+      3
+    ],
+    [
+      "cisa",
+      3
+    ],
+    [
+      "critical",
+      3
     ],
     [
       "confirms",
-      4
-    ],
-    [
-      "under",
       3
     ],
     [
-      "million",
+      "allow",
       3
     ],
     [
-      "unemployment",
+      "microsoft",
+      3
+    ],
+    [
+      "vulnerability",
+      3
+    ],
+    [
+      "systems",
+      3
+    ],
+    [
+      "cyberattack",
+      3
+    ],
+    [
+      "chaos",
+      3
+    ],
+    [
+      "ransomware",
       3
     ]
   ],
   "rising": [
     [
-      "net",
-      5,
-      7.14
+      "states",
+      3,
+      5.29
     ],
     [
-      "nemesiis",
+      "chaos",
+      3,
+      5.29
+    ],
+    [
+      "payment",
+      3,
+      5.0
+    ],
+    [
+      "agencies",
+      3,
+      4.29
+    ],
+    [
+      "allow",
+      3,
+      3.75
+    ],
+    [
+      "down",
+      3,
+      3.6
+    ],
+    [
+      "cyberattacks",
       4,
-      6.0
-    ],
-    [
-      "unemployment",
-      3,
-      6.0
-    ],
-    [
-      "exploited",
-      11,
-      4.07
-    ],
-    [
-      "flaw",
-      11,
-      3.84
-    ],
-    [
-      "that",
-      5,
-      3.66
-    ],
-    [
-      "under",
-      3,
-      3.46
-    ],
-    [
-      "vulnerability",
-      5,
       3.33
     ],
     [
-      "warns",
-      6,
-      3.1
+      "government",
+      3,
+      2.65
     ],
     [
-      "microsoft",
-      6,
-      2.95
+      "ransomware",
+      3,
+      2.65
+    ],
+    [
+      "news",
+      7,
+      2.5
     ]
   ]
 }
